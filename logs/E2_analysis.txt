@@ -1,0 +1,57 @@
+==============================================================================
+FILE: results/E2_affinity.csv
+rows=120  reps=30  conditions=['physical_4cores', 'smt_2cores']
+models=['Llama-3.2-1B-Instruct-Q8_0.gguf']  threads=['4']
+governor=['powersave']  no_turbo=['0']
+INTEGRITY: OK
+
+------------------------------------------------------------------------------
+DESCRIPTIVE STATISTICS (tok/s)
+------------------------------------------------------------------------------
+placement        test   n    median      mean      sd    CV%      min      max  95% CI of median
+physical_4cores  pp    30     54.15     54.94    4.65   8.46    53.21    79.51  [54.02, 54.27]
+physical_4cores  tg    30     13.46     13.46    0.07   0.53    13.12    13.52  [13.45, 13.49]
+smt_2cores       pp    30     40.70     40.70    0.09   0.23    40.41    40.86  [40.68, 40.76]
+smt_2cores       tg    30     14.41     14.41    0.02   0.16    14.33    14.46  [14.40, 14.41]
+
+------------------------------------------------------------------------------
+PAIRED COMPARISON: smt_2cores vs physical_4cores (same rep, order randomized)
+------------------------------------------------------------------------------
+
+TEST = PP  (n_pairs=30)
+  median physical_4cores  =    54.15 tok/s
+  median smt_2cores       =    40.70 tok/s
+  median paired change     =  -24.88 %   95% CI [-24.94, -24.66]
+  median paired ratio      = 0.7512x  95% CI [0.7506, 0.7534]
+  mean paired change       =  -25.56 %  (sd 4.38)
+  SMT faster in 0/30 pairs, slower in 30, ties 0
+  Wilcoxon signed-rank     p = <0.0001  (n_used=30)
+  exact sign test          p = <0.0001
+  -> at alpha=0.05: SIGNIFICANT
+
+TEST = TG  (n_pairs=30)
+  median physical_4cores  =    13.46 tok/s
+  median smt_2cores       =    14.41 tok/s
+  median paired change     =   +7.01 %   95% CI [+6.94, +7.05]
+  median paired ratio      = 1.0701x  95% CI [1.0694, 1.0705]
+  mean paired change       =   +7.06 %  (sd 0.44)
+  SMT faster in 30/30 pairs, slower in 0, ties 0
+  Wilcoxon signed-rank     p = <0.0001  (n_used=30)
+  exact sign test          p = <0.0001
+  -> at alpha=0.05: SIGNIFICANT
+
+------------------------------------------------------------------------------
+DRIFT & THERMAL CHECKS (pooled per placement/test)
+------------------------------------------------------------------------------
+  physical_4cores  pp    r(rep, tok/s) = -0.298   median first-half =   54.06  second-half =   54.18   mean temp_before =  48.9 C
+  physical_4cores  tg    r(rep, tok/s) = +0.011   median first-half =   13.49  second-half =   13.45   mean temp_before =  48.9 C
+  smt_2cores       pp    r(rep, tok/s) = -0.410   median first-half =   40.75  second-half =   40.68   mean temp_before =  48.7 C
+  smt_2cores       tg    r(rep, tok/s) = -0.007   median first-half =   14.41  second-half =   14.40   mean temp_before =  48.7 C
+  all rows pp: r(temp_before, tok/s) = +0.442
+  all rows tg: r(temp_before, tok/s) = -0.178
+
+==============================================================================
+MEDIAN RATIOS (smt_2cores / physical_4cores):
+  prompt processing : 0.752x  (-24.8%)
+  token generation  : 1.070x  (+7.0%)
+==============================================================================

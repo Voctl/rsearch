@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it and the associated paper when available."
+title: "rsearch: Measurement variability and operating-system effects in CPU quantized LLM inference benchmarks"
+authors:
+  - family-names: Gulmammadov
+    given-names: Denis
+version: 0.1.0
+date-released: 2026-11-27
+url: "https://github.com/Voctl/rsearch"
+license: BSD-2-Clause
