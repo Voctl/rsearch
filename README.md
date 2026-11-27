@@ -70,7 +70,7 @@ Raw CSV files are in `data/raw/`; see [`data/README.md`](data/README.md) for a d
 
 ## License
 
-- Source code and analysis scripts: BSD 2-Clause License (see [`LICENSE`](LICENSE)).
+- Source code and analysis scripts: MIT License (see [`LICENSE`](LICENSE)).
 - Research data: CC BY 4.0 (see [`data/LICENSE`](data/LICENSE)).
 - Third-party model weights and upstream software remain under their own licenses; they are not relicensed by this repository.
 
