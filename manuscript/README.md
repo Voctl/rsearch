@@ -1,19 +1,5 @@
-# Manuscript workspace
+# Manuscript files
 
-Store manuscript sources, tables, figure source notes, and reviewer revisions here.
+- `manuscript_draft_v0.1.md`: full first draft generated from the audited CSV data.
 
-Suggested main paper structure:
-
-1. Introduction
-2. Background and Related Work
-3. Research Questions
-4. Experimental Design and Methodology
-5. Results
-6. Discussion and Implications
-7. Threats to Validity
-8. Conclusion
-9. Data Availability Statement
-
-Do not claim PL1 as the confirmed cause of the E2 startup transient without
-independent CPU power/frequency/limit telemetry. Do not describe generation as
-proven memory-bound without bandwidth or hardware-counter evidence.
+The draft is not submission-ready. It contains explicit author-completion notes and missing-provenance markers. Review the manuscript against the raw CSVs, complete the environment/model metadata, and follow `docs/release_checklist.md` before submission.

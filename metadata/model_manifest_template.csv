@@ -1,0 +1,5 @@
+model_filename,model_family,parameter_count,quantization,source_url,source_revision,license,sha256,notes
+Llama-3.2-1B-Instruct-Q4_K_M.gguf,Llama 3.2 Instruct,1B,Q4_K_M,NOT_RECORDED,NOT_RECORDED,NOT_RECORDED,NOT_RECORDED,Fill from exact model source used for experiments
+Llama-3.2-1B-Instruct-Q8_0.gguf,Llama 3.2 Instruct,1B,Q8_0,NOT_RECORDED,NOT_RECORDED,NOT_RECORDED,NOT_RECORDED,Fill from exact model source used for experiments
+Llama-3.2-3B-Instruct-Q4_K_M.gguf,Llama 3.2 Instruct,3B,Q4_K_M,NOT_RECORDED,NOT_RECORDED,NOT_RECORDED,NOT_RECORDED,Fill from exact model source used for experiments
+Llama-3.2-3B-Instruct-Q8_0.gguf,Llama 3.2 Instruct,3B,Q8_0,NOT_RECORDED,NOT_RECORDED,NOT_RECORDED,NOT_RECORDED,Fill from exact model source used for experiments

@@ -1,0 +1,7 @@
+dataset,file,rows,unique_measurement_keys,duplicate_keys,invocations,incomplete_invocations,missing_tok_s,missing_n_tokens,validation
+A-clean,A_clean.csv,640,640,0,320,0,0,0,PASS
+E1-tail,E1_tail.csv,600,600,0,300,0,0,0,PASS
+stability-clean,stability_clean_1b_q4_t4.csv,40,40,0,20,0,0,0,PASS
+stability-noisy,stability_noisy_firefox_1b_q4_t4.csv,40,40,0,20,0,0,0,PASS
+E2-affinity,E2_affinity.csv,120,120,0,60,0,0,0,PASS
+pilot,pilot.csv,24,24,0,12,0,0,0,PASS

@@ -1,0 +1,12 @@
+datasets: 6
+rows: 1464
+invocations: 732
+validation_pass: 6
+planning_groups: 44
+all_groups_5pct_current: 44
+groups_2pct_current: 42
+max_n_5pct: 10
+max_n_2pct: 48
+E2_mask_errors: 0
+E2_rep1_pre_temp: 59.0
+E2_rep1_post_temp: 58.0
