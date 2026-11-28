@@ -11,6 +11,7 @@ All CSV files contain raw benchmark outputs. Each benchmark invocation is repres
 | `E2_affinity.csv` | 1B Q8_0, 4 threads, 0x0F vs 0x33 CPU masks | 30 randomized pairs; 60 invocations | Paired CPU-placement/SMT analysis |
 | `E3_pinning.csv` | 1B Q8_0, 4 threads, placements `none` / `0x0F` / `0x33` / `0-3` | 30 randomized repetitions per placement; 120 invocations | Primary CPU-placement/pinning and SMT analysis |
 | `E4_bgload.csv` | 1B Q4_K_M, 8 threads, 0/1/2 `yes` busy-loop processes | 30 randomized repetitions per condition; 90 invocations | Background-load / oversubscription sensitivity analysis |
+| `E5_headroom.csv` | 1B Q4_K_M; 4 threads with 0/1/2 and 7 threads with 0/1 `yes` busy-loop processes | 20 randomized repetitions per condition; 100 invocations | Headroom analysis: does leaving one logical CPU free offset a competing process |
 | `pilot.csv` | Early 1B/3B Q4 pilot observations | 2 repetitions per configuration | Exploratory only; excluded from primary inferential summaries |
 
 ## Important field differences
