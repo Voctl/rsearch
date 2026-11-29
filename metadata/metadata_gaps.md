@@ -1,16 +1,13 @@
-# Metadata gaps to resolve before submission
+# Metadata status
 
-The supplied archive allows the following to be documented: CPU model and core topology, RAM capacity/type, Void Linux x86_64, governor and turbo state, RAPL PL1/PL2 limits in most datasets, llama-bench command parameters in scripts, and E2 llama.cpp build/commit information.
+Recorded: CPU model/topology, RAM type, Void Linux kernel 6.18.64_1, governor/turbo (per row), RAPL limits (A-clean, E1, stability), llama.cpp build 12786 / commit fd4b137e3, SHA-256 of the four GGUF models, AC connected for E3/E4 (`logs/session_E3E4_env.txt`).
 
-Still needed from the experiment machine or historical logs:
+Still missing (use `not recorded`; do not infer):
 
-- Exact kernel release for each session (`uname -a` / `uname -r`).
-- BIOS/UEFI version and microcode revision.
-- Compiler version and build flags used for each llama.cpp binary.
-- Exact llama.cpp commit/build ID for A-clean, E1-tail, and stability sessions (do not infer from E2).
-- SHA-256 hashes and official source URLs/licenses for each GGUF model.
-- Power source / AC state per session, and any manual CPU-frequency limits.
-- Original commands and detailed background-process condition for the noisy/Firefox session.
-- Separate CPU-frequency, package-power/energy, PL1/PL2 event, and throttling-counter telemetry for E2 if the PL1 mechanism is to be asserted.
-
-Do not fabricate missing values. Use `not recorded` where the original logs cannot recover them.
+- BIOS/UEFI version and microcode revision (`lscpu` reports old-microcode vulnerabilities).
+- Compiler version and build flags of the llama.cpp binary.
+- Confirmation that the binary was not rebuilt after 2026-11-26 17:19 (check file mtime).
+- AC/battery state for pilot, stability, A-clean, E1, E2, E5.
+- Official source URLs and licenses for each GGUF (`metadata/model_manifest.csv`).
+- Original commands/background processes for the noisy (Firefox) session.
+- Frequency/power/throttle telemetry for E2 (needed before asserting a PL1 mechanism).

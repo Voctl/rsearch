@@ -1,0 +1,10 @@
+dataset,pp_tg_paired,n_tokens_ok,tok_s_finite_positive,duplicates,orders_contiguous,timestamps_monotonic,governor,no_turbo,observations_per_group
+A-clean,yes,yes,yes,0,yes,yes,powersave,0,20
+E1-tail,yes,yes,yes,0,yes,yes,powersave,0,50
+Stability clean,yes,yes,yes,0,yes,yes,powersave,0,20
+Stability noisy,yes,yes,yes,0,yes,yes,powersave,0,20
+E2 affinity,yes,yes,yes,0,yes,yes,powersave,0,30
+E3 pinning,yes,yes,yes,0,yes,yes,powersave,0,30
+E4 background load,yes,yes,yes,0,yes,yes,powersave,0,30
+E5 headroom,yes,yes,yes,0,yes,yes,powersave,0,20
+Pilot,yes,yes,yes,0,yes,yes,powersave,0,2

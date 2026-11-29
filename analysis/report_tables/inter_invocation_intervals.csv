@@ -1,0 +1,10 @@
+dataset,median_s,p95_s,max_s,n_gt_3x_median
+A-clean,69.0,161.0,163.0,0
+E1-tail,41.0,45.0,45.0,0
+Stability clean,34.0,35.0,35.0,0
+Stability noisy,41.0,47.29999999999997,59.0,0
+E2 affinity,50.176188,50.3055332,50.491946,0
+E3 pinning,43.0,49.0,50.0,0
+E4 background load,68.0,131.0,136.0,0
+E5 headroom,40.0,51.0,52.0,0
+Pilot,76.0,193.0,209.0,0
